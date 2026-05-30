@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Solicitud de Inmuebles</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/reserva.css" />
+  </head>
+
+  <body>
+    <div class="form-container">
+      <h2>Solicitar Información</h2>
+
+      <p class="subtitle">
+        Selecciona las propiedades que te interesen. El sistema calculará
+        automáticamente el monto a pagar por la solicitud de información.
+        Después de realizar el pago, adjunta el comprobante para completar tu
+        solicitud.
+      </p>
+
+      <form id="hybridReserveForm">
+        <!-- INPUT OCULTO -->
+        <input type="hidden" id="sectorSeleccionado" />
+
+        <!-- PROPIEDADES -->
+        <label class="section-title"> Selecciona las propiedades </label>
+
+        <div class="space-grid">
+          <!-- C1 -->
+          <div class="space-card" data-space="C1">
+            <div class="space-name">Casa C1</div>
+            <div class="space-zone">Nuevos Horizontes</div>
+            <div class="space-price">Costo de solicitud: Bs. 4</div>
+          </div>
+
+          <!-- C2 -->
+          <div class="space-card" data-space="C2">
+            <div class="space-name">Casa C2</div>
+            <div class="space-zone">Villa Adela</div>
+            <div class="space-price">Costo de solicitud: Bs. 4</div>
+          </div>
+
+          <!-- C3 -->
+          <div class="space-card" data-space="C3">
+            <div class="space-name">Departamento C3</div>
+            <div class="space-zone">Av. Litoral</div>
+            <div class="space-price">Costo de solicitud: Bs. 4</div>
+          </div>
+
+          <!-- C4 -->
+          <div class="space-card" data-space="C4">
+            <div class="space-name">Complejo C4</div>
+            <div class="space-zone">Villa Adela</div>
+            <div class="space-price">Costo de solicitud: Bs. 4</div>
+          </div>
+        </div>
+
+        <!-- RESUMEN -->
+        <div id="totalPago" class="total-box">Propiedades seleccionadas: 0</div>
+
+        <div id="montoTotal" class="total-box">Total a pagar: Bs. 0</div>
+
+        <!-- QR -->
+        <div
+          id="qrContainer"
+          style="display: none; text-align: center; margin-top: 20px"
+        >
+          <h3>Escanea el QR para realizar el pago</h3>
+
+          <img
+            src="assets/formadepago.jpeg"
+            alt="QR de pago"
+            style="
+              max-width: 250px;
+              width: 100%;
+              border-radius: 10px;
+              margin-top: 10px;
+            "
+          />
+
+          <p style="margin-top: 10px">
+            Realiza el pago correspondiente y luego adjunta el comprobante.
+          </p>
+        </div>
+
+        <!-- COMPROBANTE -->
+        <div id="comprobanteContainer" style="display: none">
+          <label class="section-title"> Comprobante de Pago </label>
+
+          <input type="file" id="comprobante" accept="image/*" />
+        </div>
+
+        <!-- DATOS DEL SOLICITANTE -->
+        <label class="section-title"> Datos del Solicitante </label>
+
+        <input type="text" id="nombre" placeholder="Nombre Completo" required />
+
+        <div class="inline-group">
+          <input
+            type="email"
+            id="correo"
+            placeholder="Correo Electrónico"
+            required
+          />
+
+          <input
+            type="tel"
+            id="telefono"
+            placeholder="Teléfono / WhatsApp"
+            required
+          />
+        </div>
+
+        <!-- INFORMACIÓN -->
+        <div class="file-help">
+          Una vez validado el comprobante de pago, nuestro equipo revisará tu
+          solicitud y enviará la información correspondiente de las propiedades
+          seleccionadas.
+        </div>
+
+        <!-- BOTÓN -->
+        <button type="submit" id="btnSubmit">Enviar Solicitud</button>
+      </form>
+
+      <!-- VOLVER -->
+      <button class="btn-back" onclick="window.location.href = 'index.html'">
+        Volver al Inicio
+      </button>
+
+      <!-- MENSAJE -->
+      <div id="statusMessage"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/reserva.js"></script>
+  </body>
+</html>

@@ -1,0 +1,328 @@
+/* CONTENEDOR */
+.form-container {
+  background: #1e293b;
+
+  padding: 30px 25px;
+
+  border-radius: 16px;
+
+  width: 460px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  box-sizing: border-box;
+}
+
+/* TÍTULOS */
+h2 {
+  margin: 0 0 5px 0;
+
+  font-size: 22px;
+
+  color: #fff;
+
+  text-align: center;
+
+  font-weight: 700;
+}
+
+.subtitle {
+  text-align: center;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+
+  margin: 0 0 20px 0;
+}
+
+.section-title {
+  display: block;
+
+  text-align: center;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  text-transform: uppercase;
+
+  color: #94a3b8;
+
+  margin-bottom: 10px;
+
+  letter-spacing: 0.5px;
+}
+
+/* GRID DE ESPACIOS */
+.space-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.space-card {
+  background: #0f172a;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 10px;
+
+  padding: 12px 4px;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.space-card:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.space-card.active {
+  background: rgba(37, 99, 235, 0.15);
+
+  border-color: #2563eb;
+}
+
+.space-card name {
+  display: block;
+
+  font-weight: 600;
+
+  font-size: 12px;
+
+  margin-bottom: 2px;
+}
+
+.space-card price {
+  display: block;
+
+  font-size: 11px;
+
+  color: #94a3b8;
+}
+
+/* GRUPOS */
+.inline-group {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+
+  margin-bottom: 12px;
+}
+
+.triple-group {
+  display: grid;
+
+  grid-template-columns: 1.2fr 1fr 1fr;
+
+  gap: 10px;
+
+  margin-bottom: 12px;
+}
+
+/* INPUTS */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+textarea {
+  width: 100%;
+
+  padding: 11px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 8px;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+
+  background-color: #0f172a;
+
+  color: #fff;
+
+  transition: all 0.3s ease;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  margin-bottom: 12px;
+}
+
+textarea {
+  resize: none;
+
+  height: 75px;
+
+  margin-bottom: 12px;
+
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+
+  border-color: #2563eb;
+
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* FILE */
+.file-box {
+  position: relative;
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+  margin-bottom: 6px;
+}
+
+.custom-file-upload {
+  display: block;
+
+  width: 100%;
+
+  padding: 14px 12px;
+
+  background: #0f172a;
+
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+
+  border-radius: 8px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+
+  transition: all 0.2s ease;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+.custom-file-upload:hover {
+  border-color: #2563eb;
+
+  color: #fff;
+
+  background: rgba(37, 99, 235, 0.02);
+}
+
+.file-box input[type="file"] {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  opacity: 0;
+
+  cursor: pointer;
+}
+
+.file-help {
+  font-size: 11px;
+
+  color: #94a3b8;
+
+  margin-bottom: 15px;
+
+  text-align: center;
+}
+
+/* BOTONES */
+button {
+  width: 100%;
+
+  padding: 13px;
+
+  margin-top: 10px;
+
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  background: #64748b;
+
+  cursor: not-allowed;
+}
+
+.btn-back {
+  background: transparent;
+
+  color: #94a3b8;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  margin-top: 12px;
+
+  font-weight: 500;
+}
+
+.btn-back:hover {
+  background: rgba(255, 255, 255, 0.05);
+
+  color: #fff;
+
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* STATUS */
+#statusMessage {
+  margin-top: 15px;
+
+  text-align: center;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  min-height: 18px;
+}
